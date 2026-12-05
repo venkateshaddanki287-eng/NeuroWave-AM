@@ -1,0 +1,9 @@
+Receiver performance (after gain/DC alignment) - mean of 5 noise seeds
+Input channel SNR: -3.00 dB | interferer: 720 Hz
+Envelope detector (v1): output SNR=1.892 dB (std 0.078), MSE=0.148187
+LMS + envelope (v1): output SNR=0.395 dB (std 0.037), MSE=0.209127
+RLS + envelope (v1): output SNR=1.456 dB (std 0.054), MSE=0.163796
+Band-pass + envelope: output SNR=3.426 dB (std 0.086), MSE=0.104083
+RLS + band-pass + envelope: output SNR=3.319 dB (std 0.078), MSE=0.106675
+Band-pass + neural: output SNR=5.294 dB (std 0.112), MSE=0.067705
+RLS + band-pass + neural: output SNR=5.730 dB (std 0.146), MSE=0.061253
